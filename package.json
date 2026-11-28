@@ -27,7 +27,7 @@
     "playwright": "^1.65.1",
     "prettier": "^3.10.1",
     "vite": "^8.3.8",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   },
   "engines": {
     "node": ">=22.12"
